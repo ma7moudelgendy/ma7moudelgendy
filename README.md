@@ -95,8 +95,3 @@ const mahmoud = {
 
 ---
 
-## 🧠 Currently Learning
-
-<div align="center">
-
-`REST APIs` · `Authentica
